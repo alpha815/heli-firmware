@@ -1,0 +1,8 @@
+{
+  "name": "InfluxDbV2",
+  "version": "0.1.0",
+  "description": "InfluxDB v2 Flux query client with a streaming annotated-CSV parser (uses HttpTransport).",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": { "srcDir": "src", "includeDir": "src" }
+}

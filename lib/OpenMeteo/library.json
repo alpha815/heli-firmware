@@ -1,0 +1,9 @@
+{
+  "name": "OpenMeteo",
+  "version": "0.1.0",
+  "description": "Open-Meteo forecast, air quality and geocoding client (plain http, ArduinoJson 7 streaming with a filter, PSRAM document). Uses HttpTransport.",
+  "frameworks": "*",
+  "platforms": "*",
+  "dependencies": [{ "owner": "bblanchon", "name": "ArduinoJson", "version": "^7.4.2" }],
+  "build": { "srcDir": "src", "includeDir": "src" }
+}

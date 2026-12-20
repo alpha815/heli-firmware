@@ -1,0 +1,8 @@
+{
+  "name": "HttpTransport",
+  "version": "0.1.0",
+  "description": "Small HTTP/1.1 client with a pull-based body stream (Content-Length, chunked, close-delimited). Arduino NetworkClient on the device, BSD sockets on the host.",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": { "srcDir": "src", "includeDir": "src" }
+}
